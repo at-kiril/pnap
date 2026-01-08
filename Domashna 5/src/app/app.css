@@ -1,0 +1,12 @@
+.logo {
+   width: 350px;
+}
+.container {
+   display: flexbox;
+}
+.is-first {
+   color: rgb(134, 3, 3);
+}
+.neparen {
+   color: rgb(110, 180, 210);
+}

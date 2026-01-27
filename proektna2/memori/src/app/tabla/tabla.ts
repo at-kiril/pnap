@@ -77,5 +77,8 @@ checkMatch() {
 }
   resetGame() {
     this.initializeCards();
+    this.selectedCards=[];
+    this.obidi=0;
+    this.pobedeno=false;
   }
 }

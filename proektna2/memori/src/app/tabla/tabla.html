@@ -1,0 +1,14 @@
+<div class="board">
+  <app-igra
+    *ngFor="let card of cards"
+    [card]="card"
+    (cardSelected)="selectedCard(card)">
+  </app-igra>
+</div>
+
+<div class="info">
+  <p>Tries: {{ obidi }}</p>
+  <p *ngIf="pobedeno"> Победивте во {{ obidi }} обиди 🎉</p>
+</div>
+
+<button (click)="resetGame()">Reset</button>

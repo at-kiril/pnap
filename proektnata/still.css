@@ -54,6 +54,8 @@ body.bodymain {
     position: absolute;
     bottom: 20px;
     left: 20px;
+    text-align: center;
+    width:100%;
 }
 
 .futer a {
